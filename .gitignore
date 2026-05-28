@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
+
+# MediaPipe cache
+*.pkl
+
+# Sistem file
+.DS_Store
+Thumbs.db
